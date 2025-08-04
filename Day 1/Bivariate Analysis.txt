@@ -1,0 +1,27 @@
+BiVariate Analysis
+
+There will be three types of data in two different columns:
+Numerical - Numerical
+Categorical - Categorical
+Numerical - Categorical
+
+
+Numerical - Numerical -> ScatterPlot
+sns.scatterplot(x-axis tips['total_bill'], y-axis tips['tip'],hue = df['sex'],size = ,style = )
+
+ Numerical - Categorical
+Bar Plot ->
+x -> numerical
+y-> categorical
+
+Box Plot
+sns.boxplot()
+
+Displot
+sns.distplot()
+
+
+Categorical - Categorical
+Heatmap
+ClusterMap
+PairPlot
